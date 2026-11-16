@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-02T08:47:24+00:00",
+  "updated_at": "2026-11-16T08:37:17+00:00",
   "origin": "https://www.manisa.bel.tr",
   "years": [
     2026,
@@ -103,15 +103,15 @@
       "ocr_pages": 393
     },
     "2026": {
-      "total": 89,
-      "ok": 89,
+      "total": 104,
+      "ok": 104,
       "errors": 0,
-      "pages": 313,
-      "ocr_pages": 313
+      "pages": 357,
+      "ocr_pages": 357
     }
   },
-  "total": 1389,
-  "indexed": 1389,
+  "total": 1404,
+  "indexed": 1404,
   "failed_years": [],
   "ocr_enabled": true
 }
